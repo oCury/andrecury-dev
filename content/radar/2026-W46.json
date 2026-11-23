@@ -2,80 +2,6 @@
  "artigos": [
   {
    "abstract": "",
-   "autores": "Yuqi Jia, Yunjie Tian, Jiayu Zheng, Yijun Liang, Jingchen Sun, Mengyu Zhao, Di Fu",
-   "categoria": "agentes",
-   "chave": "2611.03233",
-   "conceitos": [
-    "llm agents",
-    "tool use",
-    "reinforcement learning",
-    "synthetic data",
-    "reproducibility"
-   ],
-   "frase": "O Axion 1.0 é um modelo de fundação para agentes totalmente aberto, treinado em três etapas simples (duas de SFT e uma de aprendizado por reforço), com todo o pipeline de dados e treino publicado.",
-   "id": "2611.03233",
-   "nota": 3.43,
-   "novo": 0.97,
-   "publicado": "2026-11-02",
-   "relevancia": 3.14,
-   "resumido": true,
-   "secoes": [
-    [
-     "O que propõe",
-     "Propõe treinar um modelo de agente com um receituário mais enxuto, sem mid-training, DPO ou destilação on-policy. A primeira etapa de SFT ensina raciocínio autocontido com problemas sintetizados e reforçados a partir das soluções do próprio modelo base. A segunda ensina raciocínio dependente de ferramentas, com tarefas verificáveis automaticamente sobre dados reais e computação determinística. Depois, o aprendizado por reforço melhora raciocínio de longo horizonte e a interação com ferramentas e ambientes."
-    ],
-    [
-     "Por que importa",
-     "Para quem constrói sistemas com IA, o trabalho mostra que é possível reproduzir um agente com pipeline curto, desde que os dados sejam bem construídos e verificáveis. Os autores também publicam prompts, filtros e código de verificação, o que permite inspecionar e adaptar o processo em vez de depender só dos pesos."
-    ],
-    [
-     "Limitações",
-     "O texto fornecido é apenas um trecho (resumo, introdução e início da seção de construção de dados), sem tabelas de resultados, então não é possível verificar as alegações de desempenho competitivo com modelos comerciais. Também não há detalhes suficientes para avaliar o custo computacional ou a generalização fora dos benchmarks citados."
-    ]
-   ],
-   "semana": "2026-W46",
-   "titulo": "Axion 1.0: Open Agent Foundation Models, Simplified",
-   "votos": 49
-  },
-  {
-   "abstract": "",
-   "autores": "Pengfei Zhou, Yixing Ma, Hexin Wang, Weidong Tang, Zhenglin Wan, Wangbo Zhao, Yang You",
-   "categoria": "agentes",
-   "chave": "2611.05275",
-   "conceitos": [
-    "model routing",
-    "inference efficiency",
-    "multimodal",
-    "benchmarks",
-    "robotics"
-   ],
-   "frase": "O artigo propõe um framework para roteamento dinâmico entre modelos, ferramentas e políticas de IA em várias modalidades, com base em uma matriz de 374.401 execuções em 25 benchmarks.",
-   "id": "2611.05275",
-   "nota": 3.41,
-   "novo": 0.95,
-   "publicado": "2026-11-03",
-   "relevancia": 3.11,
-   "resumido": true,
-   "secoes": [
-    [
-     "O que propõe",
-     "O Route Anything define uma teoria de roteamento ótimo sob trade-off entre qualidade e custo e mostra como a informação disponível ao roteador limita o desempenho que ele pode atingir. Os autores construíram uma matriz de execuções em que 452 configurações candidatas rodam sobre as mesmas entradas, cobrindo linguagem, imagem, vídeo, fala, agentes de código e manipulação robótica. Com essa matriz, treinam e testam roteadores aprendidos e medem quanto ganho é possível e quando o roteamento reduz custo."
-    ],
-    [
-     "Por que importa",
-     "Para quem constrói sistemas com IA, o resultado indica que escolher o candidato por entrada pode melhorar qualidade ou reduzir custo em relação a um modelo fixo, com o oracle por entrada 5,4 pontos acima do melhor candidato fixo. O artigo também sugere treinar roteadores com o resultado observado (sucesso) em vez de rótulos de \"vencedor\", que, segundo os autores, tiveram desempenho pior. Em robótica, o roteador aprendido obteve 71,6% de sucesso contra 70,5% do melhor política única, com 24% menos tempo de política."
-    ],
-    [
-     "Limitações",
-     "O texto fornecido é apenas o resumo e um trecho da introdução, então não consigo verificar a metodologia completa, a significância estatística nem os detalhes dos experimentos. Os ganhos são pequenos na média (+0,3 pontos em 16 benchmarks) e os números citados vêm dos próprios autores, com um custo de referência específico, o que limita a generalização para outros contextos."
-    ]
-   ],
-   "semana": "2026-W46",
-   "titulo": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
-   "votos": 81
-  },
-  {
-   "abstract": "",
    "autores": "Tianming Sha, Junnan Li, Siqi Zhao",
    "categoria": "agentes",
    "chave": "2611.06956",
@@ -125,7 +51,7 @@
    ],
    "frase": "O artigo propõe HEELO, um framework que monta o harness de cada tarefa de agente a partir de uma biblioteca de \"primitivas agent-native\" (recursos reutilizáveis com um LLM residente que os aplica no contexto), e reporta ganhos em benchmarks.",
    "id": "2611.07461",
-   "nota": 3.33,
+   "nota": 3.31,
    "novo": 0.97,
    "publicado": "2026-11-05",
    "relevancia": 3.31,
@@ -147,43 +73,6 @@
    "semana": "2026-W46",
    "titulo": "The Last Mile to the Real World: Agent-Native Primitives as Reusable Building Blocks for Solving Real-World Tasks",
    "votos": 3
-  },
-  {
-   "abstract": "",
-   "autores": "Guanting Dong, Zhichao Sun, Xinyu Yang, Rui Wang, Xin Deng, Jiajie Jin, Zhixiong Yang, Junhao Huang, Han Han, Mingyu Ma, Xiaotao Wang, Yuyang Hu, Xiaoshuai Song, Xiaoxi Li, Jiejun Tan, Zhecan Wang, Shihan Dou, Honglin Guo, Zhiheng Xi, Tao Gui, Tao Ji, Qi Zhang, Yutao Zhu, Ji-Rong Wen, Zhicheng Dou",
-   "categoria": "agentes",
-   "chave": "2611.05036",
-   "conceitos": [
-    "llm agents",
-    "tool use",
-    "synthetic data",
-    "benchmarks",
-    "reinforcement learning"
-   ],
-   "frase": "O ToolSpace sintetiza ambientes de treino para agentes LLM a partir de traces de execução reais de serviços MCP, em vez de partir de bancos de dados sintéticos, e reporta ganhos em benchmarks de uso de ferramentas.",
-   "id": "2611.05036",
-   "nota": 3.23,
-   "novo": 0.98,
-   "publicado": "2026-11-03",
-   "relevancia": 2.98,
-   "resumido": true,
-   "secoes": [
-    [
-     "O que propõe",
-     "O método extrai dependências de dados, estado e retry entre chamadas adjacentes em traces, usando regras determinísticas e não julgamento de LLM, e agrupa o grafo resultante de composição de ferramentas em ambientes. Bancos de dados são sintetizados só para ambientes que alteram estado. Sobre esse grafo, caminhos aleatórios com consciência de estado e rollback são convertidos em tarefas em linguagem natural com verificações por asserção, e só são mantidos os casos que reproduzem com sucesso a partir do estado inicial."
-    ],
-    [
-     "Por que importa",
-     "Para quem constrói sistemas com agentes e ferramentas, o artigo sugere que a origem das encadeamentos de chamadas (observados na execução ou inferidos por LLM) afeta a qualidade do treino, já que as ablações favorecem as arestas confirmadas pela execução. Segundo o resumo, o Qwen3.6-35B-A3B sobe de 23.0 para 41.0 de média com esses dados, e as versões \"Pro\" dos benchmarks derrubam modelos de fronteira em até 38.2 pontos."
-    ],
-    [
-     "Limitações",
-     "O texto fornecido é apenas o resumo e um trecho da introdução, sem as regras de mineração, o protocolo de avaliação, a variância entre execuções ou a composição dos dados, então não é possível verificar os números. Os resultados vêm dos próprios autores, e as comparações com modelos proprietários dependem de condições que o trecho não descreve."
-    ]
-   ],
-   "semana": "2026-W46",
-   "titulo": "ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents",
-   "votos": 42
   },
   {
    "abstract": "",
@@ -224,80 +113,6 @@
   },
   {
    "abstract": "",
-   "autores": "Peter Belcak, Saurav Muralidharan, Jindong Jiang, Yonggan Fu, Wonmin Byeon, Hanrong Ye, Ryan Angilly, Ali Taghibakhshi, Shih-Yang Liu, Siru Ouyang, Greg Heinrich, Pavlo Molchanov",
-   "categoria": "agentes",
-   "chave": "2611.05306",
-   "conceitos": [
-    "long context",
-    "context management",
-    "inference efficiency",
-    "coding agents",
-    "agent memory"
-   ],
-   "frase": "O artigo argumenta que modelos de linguagem podem manter contextos curtos, com compactação frequente, sem perda significativa de acurácia, e propõe modelos de espaço de estados semânticos (SSSMs) como alternativa aos modelos de contexto longo.",
-   "id": "2611.05306",
-   "nota": 3.2,
-   "novo": 0.89,
-   "publicado": "2026-11-03",
-   "relevancia": 3.07,
-   "resumido": true,
-   "secoes": [
-    [
-     "O que propõe",
-     "Os autores afirmam que tokens gerados em contextos mais profundos custam mais, com diferença de até 7x em modelos abertos de ponta, segundo o resumo. Eles testam compactação frequente em tarefas de horizonte longo e de entrada longa, e relatam pouca ou nenhuma perda de acurácia. Também reportam que o desempenho em tarefas longas de engenharia de software não colapsa quando o agente faz no máximo uma ação por contexto. A partir disso, descrevem o conceito de SSSMs."
-    ],
-    [
-     "Por que importa",
-     "Para quem constrói sistemas com agentes, a tese sugere que histórico acumulado e entradas grandes podem ser substituídos por estado compactado e leitura seletiva de recursos, o que reduz custo e latência. Isso aponta para desenhar a gestão de contexto como parte central da arquitetura do agente, e não como detalhe de implementação. Se os resultados se confirmarem, o custo por token em contextos longos deixa de ser um fator a aceitar passivamente."
-    ],
-    [
-     "Limitações",
-     "O trecho fornecido contém apenas o resumo e parte da introdução, sem a descrição dos benchmarks, dos métodos de compactação, dos modelos avaliados nas tarefas de acurácia e das métricas. Por isso, não é possível avaliar a robustez das afirmações de acurácia nem as condições em que o 7x de custo se aplica. A Tabela 1 também aparece com números ilegíveis no texto extraído."
-    ]
-   ],
-   "semana": "2026-W46",
-   "titulo": "You don't need long context",
-   "votos": 22
-  },
-  {
-   "abstract": "",
-   "autores": "Muyao Yuan, Liyan Xu, Weizhan Zhang, Muyan Jiao, Jiangnan Li, Jinchao Zhang, Jie Zhou",
-   "categoria": "sistemas",
-   "chave": "2611.04814",
-   "conceitos": [
-    "reasoning",
-    "inference efficiency",
-    "fine-tuning",
-    "self-improvement",
-    "benchmarks"
-   ],
-   "frase": "O LoCo reduz o raciocínio excessivo de modelos de linguagem ao ensiná-los, em cada estado do raciocínio, quando parar e quando continuar, usando preferências de DPO sobre continuações do mesmo prefixo.",
-   "id": "2611.04814",
-   "nota": 3.17,
-   "novo": 0.98,
-   "publicado": "2026-11-03",
-   "relevancia": 2.87,
-   "resumido": true,
-   "secoes": [
-    [
-     "O que propõe",
-     "O método detecta estados de \"overthinking\" nos próprios rastros de raciocínio do modelo e congela o prefixo até esse ponto. A partir dele, gera continuações mais curtas e verificadas, e treina com DPO sobre pares de preferência condicionados ao estado. Os dados vêm só de traços matemáticos gerados pelo próprio modelo."
-    ],
-    [
-     "Por que importa",
-     "Quem usa modelos de raciocínio paga por tokens e latência, e o artigo mostra uma forma de reduzir esse custo sem depender apenas de respostas mais curtas no total. Segundo o resumo, a redução de comprimento de completude foi de 41,7% a 45,4% em matemática e de 23,4% a 36,3% em código, com treino só em matemática. Se os resultados se sustentarem, isso sugere que ajustes baseados em dados do próprio modelo podem reduzir custo de inferência em tarefas de código."
-    ],
-    [
-     "Limitações",
-     "O trecho fornecido contém apenas o resumo, a introdução e parte dos trabalhos relacionados, então não é possível verificar os detalhes de detecção dos estados, os critérios de verificação nem os números completos de acurácia. Os resultados são os reportados pelos autores, e o código e o modelo ainda são apresentados como \"serão liberados\"."
-    ]
-   ],
-   "semana": "2026-W46",
-   "titulo": "Think Less, Locally: Local Preference Learning for Reasoning Compression",
-   "votos": 63
-  },
-  {
-   "abstract": "",
    "autores": "Haihui Liu, Yang Chen, Zice Qiu, Yun Zhang, Jialun Zhong, Wenhua Wang, Yanzeng Li, Tian Wang",
    "categoria": "agentes",
    "chave": "2611.05953",
@@ -332,6 +147,43 @@
    "semana": "2026-W46",
    "titulo": "Graph-Mediated Large Language Model Systems in the Agentic Era: Reasoning, Knowledge, Retrieval, Execution, and Coordination",
    "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Yuqi Jia, Yunjie Tian, Jiayu Zheng, Yijun Liang, Jingchen Sun, Mengyu Zhao, Di Fu",
+   "categoria": "agentes",
+   "chave": "2611.03233",
+   "conceitos": [
+    "llm agents",
+    "tool use",
+    "reinforcement learning",
+    "synthetic data",
+    "reproducibility"
+   ],
+   "frase": "O Axion 1.0 é um modelo de fundação para agentes totalmente aberto, treinado em três etapas simples (duas de SFT e uma de aprendizado por reforço), com todo o pipeline de dados e treino publicado.",
+   "id": "2611.03233",
+   "nota": 3.14,
+   "novo": 0.97,
+   "publicado": "2026-11-02",
+   "relevancia": 3.14,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Propõe treinar um modelo de agente com um receituário mais enxuto, sem mid-training, DPO ou destilação on-policy. A primeira etapa de SFT ensina raciocínio autocontido com problemas sintetizados e reforçados a partir das soluções do próprio modelo base. A segunda ensina raciocínio dependente de ferramentas, com tarefas verificáveis automaticamente sobre dados reais e computação determinística. Depois, o aprendizado por reforço melhora raciocínio de longo horizonte e a interação com ferramentas e ambientes."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com IA, o trabalho mostra que é possível reproduzir um agente com pipeline curto, desde que os dados sejam bem construídos e verificáveis. Os autores também publicam prompts, filtros e código de verificação, o que permite inspecionar e adaptar o processo em vez de depender só dos pesos."
+    ],
+    [
+     "Limitações",
+     "O texto fornecido é apenas um trecho (resumo, introdução e início da seção de construção de dados), sem tabelas de resultados, então não é possível verificar as alegações de desempenho competitivo com modelos comerciais. Também não há detalhes suficientes para avaliar o custo computacional ou a generalização fora dos benchmarks citados."
+    ]
+   ],
+   "semana": "2026-W46",
+   "titulo": "Axion 1.0: Open Agent Foundation Models, Simplified",
+   "votos": 49
   },
   {
    "abstract": "",
@@ -372,40 +224,40 @@
   },
   {
    "abstract": "",
-   "autores": "Xiaobo Wang, Zimu Wang, Siyu Ye, Jiaqi Li, Min Tang, Jun Bai, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Qi Liu, Zilong Zheng",
+   "autores": "Pengfei Zhou, Yixing Ma, Hexin Wang, Weidong Tang, Zhenglin Wan, Wangbo Zhao, Yang You",
    "categoria": "agentes",
-   "chave": "2611.07624",
+   "chave": "2611.05275",
    "conceitos": [
-    "llm agents",
-    "evaluation",
+    "model routing",
+    "inference efficiency",
+    "multimodal",
     "benchmarks",
-    "coding agents",
-    "self-improvement"
+    "robotics"
    ],
-   "frase": "O artigo mostra que um score agregado mais alto em benchmark não garante que um agente evoluído seja confiável, barato ou útil fora das tarefas usadas na evolução, e propõe avaliação que considere preservação de ganhos e condições de aplicabilidade.",
-   "id": "2611.07624",
-   "nota": 3.12,
+   "frase": "O artigo propõe um framework para roteamento dinâmico entre modelos, ferramentas e políticas de IA em várias modalidades, com base em uma matriz de 374.401 execuções em 25 benchmarks.",
+   "id": "2611.05275",
+   "nota": 3.11,
    "novo": 0.95,
-   "publicado": "2026-11-05",
-   "relevancia": 2.98,
+   "publicado": "2026-11-03",
+   "relevancia": 3.11,
    "resumido": true,
    "secoes": [
     [
      "O que propõe",
-     "Os autores comparam quatro métodos de evolução de harness (AHE, HyperAgents, A-Evolve e GEPA) com MiniSWE e Codex, em Banking (tarefas gerais) e Terminal-Bench 2 (programação). Também propõem avaliação centrada em preservação, regras de decisão testadas e condições explícitas de aplicabilidade. Como trabalho construtivo, apresentam uma revisão das operações select, analyze, mutate e gate, chamada no resumo de EvoAudit e na introdução de AGE."
+     "O Route Anything define uma teoria de roteamento ótimo sob trade-off entre qualidade e custo e mostra como a informação disponível ao roteador limita o desempenho que ele pode atingir. Os autores construíram uma matriz de execuções em que 452 configurações candidatas rodam sobre as mesmas entradas, cobrindo linguagem, imagem, vídeo, fala, agentes de código e manipulação robótica. Com essa matriz, treinam e testam roteadores aprendidos e medem quanto ganho é possível e quando o roteamento reduz custo."
     ],
     [
      "Por que importa",
-     "Para quem constrói sistemas com agentes, o score médio pode esconder regressões em tarefas que antes funcionavam e aumentar o custo de deploy. Antes de adotar uma versão evoluída, vale medir tarefas perdidas, custo e desempenho em tarefas não usadas na evolução. Segundo o texto, mudanças específicas costumam superar lembretes genéricos, mas combiná-las pode alterar o ganho, então testes de compatibilidade são necessários."
+     "Para quem constrói sistemas com IA, o resultado indica que escolher o candidato por entrada pode melhorar qualidade ou reduzir custo em relação a um modelo fixo, com o oracle por entrada 5,4 pontos acima do melhor candidato fixo. O artigo também sugere treinar roteadores com o resultado observado (sucesso) em vez de rótulos de \"vencedor\", que, segundo os autores, tiveram desempenho pior. Em robótica, o roteador aprendido obteve 71,6% de sucesso contra 70,5% do melhor política única, com 24% menos tempo de política."
     ],
     [
      "Limitações",
-     "O trecho recebido está truncado no meio da seção de trabalhos relacionados, sem tabelas nem resultados numéricos completos, então não dá para avaliar a robustez estatística dos achados. Além disso, o resumo chama o método de EvoAudit e a introdução de AGE, e só com este texto não é possível confirmar os detalhes da proposta construtiva."
+     "O texto fornecido é apenas o resumo e um trecho da introdução, então não consigo verificar a metodologia completa, a significância estatística nem os detalhes dos experimentos. Os ganhos são pequenos na média (+0,3 pontos em 16 benchmarks) e os números citados vêm dos próprios autores, com um custo de referência específico, o que limita a generalização para outros contextos."
     ]
    ],
    "semana": "2026-W46",
-   "titulo": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
-   "votos": 23
+   "titulo": "Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems",
+   "votos": 81
   },
   {
    "abstract": "",
@@ -443,43 +295,6 @@
    "semana": "2026-W46",
    "titulo": "Recursive Sparse Attention: Million-Token Length Extrapolation at Logarithmic Cost",
    "votos": 0
-  },
-  {
-   "abstract": "",
-   "autores": "Erkang Zhu, Yin Lin, Xiaorong Shi, Xuanrui Lin, Jingren Zhou",
-   "categoria": "agentes",
-   "chave": "2611.04035",
-   "conceitos": [
-    "self-improvement",
-    "multi-agent systems",
-    "agent memory",
-    "agent harness",
-    "benchmarks"
-   ],
-   "frase": "O Recursa é um sistema de foundation model que se adapta a domínios novos por meio de auto-aperfeiçoamento recursivo, guardando o que aprende em um repositório de conhecimento, sem professor humano nem modelo mais forte.",
-   "id": "2611.04035",
-   "nota": 3.1,
-   "novo": 0.96,
-   "publicado": "2026-11-02",
-   "relevancia": 2.99,
-   "resumido": true,
-   "secoes": [
-    [
-     "O que propõe",
-     "O sistema cria um repositório de conhecimento com instruções, skills, memórias de tarefas passadas e reflexões sobre melhorias. Primeiro, ele é inicializado a partir de materiais do domínio, com agentes paralelos que resumem e mapeiam esses materiais e praticam com tarefas geradas deles. Depois, agentes \"learners\" executam tarefas com agentes \"solvers\", validam melhorias e as incorporam ao repositório. O mesmo modelo atua nos dois papéis."
-    ],
-    [
-     "Por que importa",
-     "Quando não há dados de treino nem sinal de recompensa confiável, o texto argumenta que é mais viável adaptar as instruções, skills, memória e harness do sistema do que re-treinar o modelo. Para quem constrói sistemas com IA, isso sugere tratar o repositório de conhecimento e o ciclo de validação como partes centrais da arquitetura, não apenas o modelo."
-    ],
-    [
-     "Limitações",
-     "O texto é apenas a introdução e o resumo, então não permite avaliar a metodologia completa, o custo computacional nem a variância dos resultados. Os ganhos reportados (30% → 55% e 35% → 46% de taxa de acerto total) vêm de um único benchmark (Harvey LAB Firm Knowledge) e de dois modelos."
-    ]
-   ],
-   "semana": "2026-W46",
-   "titulo": "Recursa: Toward Recursively Self-Improving Foundation Model Systems",
-   "votos": 18
   },
   {
    "abstract": "",
@@ -554,11 +369,196 @@
    "semana": "2026-W46",
    "titulo": "The Memory Trap: Language Agents Overgeneralize from Benign Interactions",
    "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Peter Belcak, Saurav Muralidharan, Jindong Jiang, Yonggan Fu, Wonmin Byeon, Hanrong Ye, Ryan Angilly, Ali Taghibakhshi, Shih-Yang Liu, Siru Ouyang, Greg Heinrich, Pavlo Molchanov",
+   "categoria": "agentes",
+   "chave": "2611.05306",
+   "conceitos": [
+    "long context",
+    "context management",
+    "inference efficiency",
+    "coding agents",
+    "agent memory"
+   ],
+   "frase": "O artigo argumenta que modelos de linguagem podem manter contextos curtos, com compactação frequente, sem perda significativa de acurácia, e propõe modelos de espaço de estados semânticos (SSSMs) como alternativa aos modelos de contexto longo.",
+   "id": "2611.05306",
+   "nota": 3.07,
+   "novo": 0.89,
+   "publicado": "2026-11-03",
+   "relevancia": 3.07,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores afirmam que tokens gerados em contextos mais profundos custam mais, com diferença de até 7x em modelos abertos de ponta, segundo o resumo. Eles testam compactação frequente em tarefas de horizonte longo e de entrada longa, e relatam pouca ou nenhuma perda de acurácia. Também reportam que o desempenho em tarefas longas de engenharia de software não colapsa quando o agente faz no máximo uma ação por contexto. A partir disso, descrevem o conceito de SSSMs."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes, a tese sugere que histórico acumulado e entradas grandes podem ser substituídos por estado compactado e leitura seletiva de recursos, o que reduz custo e latência. Isso aponta para desenhar a gestão de contexto como parte central da arquitetura do agente, e não como detalhe de implementação. Se os resultados se confirmarem, o custo por token em contextos longos deixa de ser um fator a aceitar passivamente."
+    ],
+    [
+     "Limitações",
+     "O trecho fornecido contém apenas o resumo e parte da introdução, sem a descrição dos benchmarks, dos métodos de compactação, dos modelos avaliados nas tarefas de acurácia e das métricas. Por isso, não é possível avaliar a robustez das afirmações de acurácia nem as condições em que o 7x de custo se aplica. A Tabela 1 também aparece com números ilegíveis no texto extraído."
+    ]
+   ],
+   "semana": "2026-W46",
+   "titulo": "You don't need long context",
+   "votos": 22
+  },
+  {
+   "abstract": "",
+   "autores": "Erkang Zhu, Yin Lin, Xiaorong Shi, Xuanrui Lin, Jingren Zhou",
+   "categoria": "agentes",
+   "chave": "2611.04035",
+   "conceitos": [
+    "self-improvement",
+    "multi-agent systems",
+    "agent memory",
+    "agent harness",
+    "benchmarks"
+   ],
+   "frase": "O Recursa é um sistema de foundation model que se adapta a domínios novos por meio de auto-aperfeiçoamento recursivo, guardando o que aprende em um repositório de conhecimento, sem professor humano nem modelo mais forte.",
+   "id": "2611.04035",
+   "nota": 2.99,
+   "novo": 0.96,
+   "publicado": "2026-11-02",
+   "relevancia": 2.99,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O sistema cria um repositório de conhecimento com instruções, skills, memórias de tarefas passadas e reflexões sobre melhorias. Primeiro, ele é inicializado a partir de materiais do domínio, com agentes paralelos que resumem e mapeiam esses materiais e praticam com tarefas geradas deles. Depois, agentes \"learners\" executam tarefas com agentes \"solvers\", validam melhorias e as incorporam ao repositório. O mesmo modelo atua nos dois papéis."
+    ],
+    [
+     "Por que importa",
+     "Quando não há dados de treino nem sinal de recompensa confiável, o texto argumenta que é mais viável adaptar as instruções, skills, memória e harness do sistema do que re-treinar o modelo. Para quem constrói sistemas com IA, isso sugere tratar o repositório de conhecimento e o ciclo de validação como partes centrais da arquitetura, não apenas o modelo."
+    ],
+    [
+     "Limitações",
+     "O texto é apenas a introdução e o resumo, então não permite avaliar a metodologia completa, o custo computacional nem a variância dos resultados. Os ganhos reportados (30% → 55% e 35% → 46% de taxa de acerto total) vêm de um único benchmark (Harvey LAB Firm Knowledge) e de dois modelos."
+    ]
+   ],
+   "semana": "2026-W46",
+   "titulo": "Recursa: Toward Recursively Self-Improving Foundation Model Systems",
+   "votos": 18
+  },
+  {
+   "abstract": "",
+   "autores": "Guanting Dong, Zhichao Sun, Xinyu Yang, Rui Wang, Xin Deng, Jiajie Jin, Zhixiong Yang, Junhao Huang, Han Han, Mingyu Ma, Xiaotao Wang, Yuyang Hu, Xiaoshuai Song, Xiaoxi Li, Jiejun Tan, Zhecan Wang, Shihan Dou, Honglin Guo, Zhiheng Xi, Tao Gui, Tao Ji, Qi Zhang, Yutao Zhu, Ji-Rong Wen, Zhicheng Dou",
+   "categoria": "agentes",
+   "chave": "2611.05036",
+   "conceitos": [
+    "llm agents",
+    "tool use",
+    "synthetic data",
+    "benchmarks",
+    "reinforcement learning"
+   ],
+   "frase": "O ToolSpace sintetiza ambientes de treino para agentes LLM a partir de traces de execução reais de serviços MCP, em vez de partir de bancos de dados sintéticos, e reporta ganhos em benchmarks de uso de ferramentas.",
+   "id": "2611.05036",
+   "nota": 2.98,
+   "novo": 0.98,
+   "publicado": "2026-11-03",
+   "relevancia": 2.98,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O método extrai dependências de dados, estado e retry entre chamadas adjacentes em traces, usando regras determinísticas e não julgamento de LLM, e agrupa o grafo resultante de composição de ferramentas em ambientes. Bancos de dados são sintetizados só para ambientes que alteram estado. Sobre esse grafo, caminhos aleatórios com consciência de estado e rollback são convertidos em tarefas em linguagem natural com verificações por asserção, e só são mantidos os casos que reproduzem com sucesso a partir do estado inicial."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes e ferramentas, o artigo sugere que a origem das encadeamentos de chamadas (observados na execução ou inferidos por LLM) afeta a qualidade do treino, já que as ablações favorecem as arestas confirmadas pela execução. Segundo o resumo, o Qwen3.6-35B-A3B sobe de 23.0 para 41.0 de média com esses dados, e as versões \"Pro\" dos benchmarks derrubam modelos de fronteira em até 38.2 pontos."
+    ],
+    [
+     "Limitações",
+     "O texto fornecido é apenas o resumo e um trecho da introdução, sem as regras de mineração, o protocolo de avaliação, a variância entre execuções ou a composição dos dados, então não é possível verificar os números. Os resultados vêm dos próprios autores, e as comparações com modelos proprietários dependem de condições que o trecho não descreve."
+    ]
+   ],
+   "semana": "2026-W46",
+   "titulo": "ToolSpace: Scaling Tool-Centric Environment Synthesis for Long-Horizon Agents",
+   "votos": 42
+  },
+  {
+   "abstract": "",
+   "autores": "Xiaobo Wang, Zimu Wang, Siyu Ye, Jiaqi Li, Min Tang, Jun Bai, Yuling Shi, Ruobing Wang, Jingjing Zhang, Chaofan Wang, Kai Wu, Mengnan Qi, Kai Cai, Xiaodong Gu, Qi Liu, Zilong Zheng",
+   "categoria": "agentes",
+   "chave": "2611.07624",
+   "conceitos": [
+    "llm agents",
+    "evaluation",
+    "benchmarks",
+    "coding agents",
+    "self-improvement"
+   ],
+   "frase": "O artigo mostra que um score agregado mais alto em benchmark não garante que um agente evoluído seja confiável, barato ou útil fora das tarefas usadas na evolução, e propõe avaliação que considere preservação de ganhos e condições de aplicabilidade.",
+   "id": "2611.07624",
+   "nota": 2.98,
+   "novo": 0.95,
+   "publicado": "2026-11-05",
+   "relevancia": 2.98,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores comparam quatro métodos de evolução de harness (AHE, HyperAgents, A-Evolve e GEPA) com MiniSWE e Codex, em Banking (tarefas gerais) e Terminal-Bench 2 (programação). Também propõem avaliação centrada em preservação, regras de decisão testadas e condições explícitas de aplicabilidade. Como trabalho construtivo, apresentam uma revisão das operações select, analyze, mutate e gate, chamada no resumo de EvoAudit e na introdução de AGE."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes, o score médio pode esconder regressões em tarefas que antes funcionavam e aumentar o custo de deploy. Antes de adotar uma versão evoluída, vale medir tarefas perdidas, custo e desempenho em tarefas não usadas na evolução. Segundo o texto, mudanças específicas costumam superar lembretes genéricos, mas combiná-las pode alterar o ganho, então testes de compatibilidade são necessários."
+    ],
+    [
+     "Limitações",
+     "O trecho recebido está truncado no meio da seção de trabalhos relacionados, sem tabelas nem resultados numéricos completos, então não dá para avaliar a robustez estatística dos achados. Além disso, o resumo chama o método de EvoAudit e a introdução de AGE, e só com este texto não é possível confirmar os detalhes da proposta construtiva."
+    ]
+   ],
+   "semana": "2026-W46",
+   "titulo": "Beneath the Surface: What We Overlook When We Talk About Agent Evolution",
+   "votos": 23
+  },
+  {
+   "abstract": "",
+   "autores": "Muyao Yuan, Liyan Xu, Weizhan Zhang, Muyan Jiao, Jiangnan Li, Jinchao Zhang, Jie Zhou",
+   "categoria": "sistemas",
+   "chave": "2611.04814",
+   "conceitos": [
+    "reasoning",
+    "inference efficiency",
+    "fine-tuning",
+    "self-improvement",
+    "benchmarks"
+   ],
+   "frase": "O LoCo reduz o raciocínio excessivo de modelos de linguagem ao ensiná-los, em cada estado do raciocínio, quando parar e quando continuar, usando preferências de DPO sobre continuações do mesmo prefixo.",
+   "id": "2611.04814",
+   "nota": 2.87,
+   "novo": 0.98,
+   "publicado": "2026-11-03",
+   "relevancia": 2.87,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O método detecta estados de \"overthinking\" nos próprios rastros de raciocínio do modelo e congela o prefixo até esse ponto. A partir dele, gera continuações mais curtas e verificadas, e treina com DPO sobre pares de preferência condicionados ao estado. Os dados vêm só de traços matemáticos gerados pelo próprio modelo."
+    ],
+    [
+     "Por que importa",
+     "Quem usa modelos de raciocínio paga por tokens e latência, e o artigo mostra uma forma de reduzir esse custo sem depender apenas de respostas mais curtas no total. Segundo o resumo, a redução de comprimento de completude foi de 41,7% a 45,4% em matemática e de 23,4% a 36,3% em código, com treino só em matemática. Se os resultados se sustentarem, isso sugere que ajustes baseados em dados do próprio modelo podem reduzir custo de inferência em tarefas de código."
+    ],
+    [
+     "Limitações",
+     "O trecho fornecido contém apenas o resumo, a introdução e parte dos trabalhos relacionados, então não é possível verificar os detalhes de detecção dos estados, os critérios de verificação nem os números completos de acurácia. Os resultados são os reportados pelos autores, e o código e o modelo ainda são apresentados como \"serão liberados\"."
+    ]
+   ],
+   "semana": "2026-W46",
+   "titulo": "Think Less, Locally: Local Preference Learning for Reasoning Compression",
+   "votos": 63
   }
  ],
  "semana": "2026-W46",
  "totais": {
-  "coletados": 2199,
-  "triados": 2199
+  "coletados": 2190,
+  "triados": 2190
  }
 }
