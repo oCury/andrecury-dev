@@ -72,7 +72,7 @@
    ],
    "semana": "2026-W48",
    "titulo": "Beam Model Technical Report",
-   "votos": 0
+   "votos": 24
   },
   {
    "abstract": "",
@@ -325,7 +325,7 @@
    ],
    "semana": "2026-W48",
    "titulo": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
-   "votos": 0
+   "votos": 8
   },
   {
    "abstract": "",
@@ -549,7 +549,7 @@
  ],
  "semana": "2026-W48",
  "totais": {
-  "coletados": 1979,
-  "triados": 1979
+  "coletados": 1963,
+  "triados": 1963
  }
 }

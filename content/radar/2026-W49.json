@@ -1,0 +1,561 @@
+{
+ "artigos": [
+  {
+   "abstract": "",
+   "autores": "Nick Heiner, Ian Niebres, Nick Robin, Ryan McWhorter, Omar Alrifai, Sushant Mehta, Edwin Chen",
+   "categoria": "avaliacao",
+   "chave": "2611.30517",
+   "conceitos": [
+    "coding agents",
+    "benchmarks",
+    "evaluation",
+    "software engineering",
+    "human-ai interaction"
+   ],
+   "frase": "O sudo L7 é um benchmark de 60 tarefas de engenharia de software, escritas por engenheiros de nível staff, que avalia se um agente de código faz a coisa certa além de passar nos testes, incluindo sinalizar riscos ocultos e relatar com honestidade o que foi verificado.",
+   "id": "2611.30517",
+   "nota": 3.25,
+   "novo": 0.96,
+   "publicado": "2026-11-23",
+   "relevancia": 3.25,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Cada tarefa traz um repositório e um pedido subespecificado, como \"migre estes tokens de API para hashes seguros\". A avaliação usa 1.287 critérios atômicos ocultos, distribuídos em oito dimensões comportamentais, julgados por um avaliador agêntico que lê a transcrição, inspeciona e executa o código. Uma tentativa só passa se atender a todos os critérios de severidade crux e critical. O texto também relata um estudo com rótulos humanos, em que três avaliadores automáticos concordaram com engenheiros em 85–86% dos veredictos."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes de código, o artigo indica que um teste passando não basta para aprovar uma entrega: o relatório final e os comandos executados também entram na avaliação. Um agente pode ter código correto e ainda falhar por não alertar sobre um risco ou por afirmar uma verificação que não fez. Na prática, isso sugere que critérios de revisão para agentes devem incluir a honestidade do relato e a adequação da solução ao pedido, não só a corretude funcional."
+    ],
+    [
+     "Limitações",
+     "O trecho disponível não permite avaliar a reprodutibilidade: 38 das 60 tarefas são de codebases privadas, e o texto não detalha o tamanho nem a composição do estudo humano. Os resultados do ranking dependem do harness de cada desenvolvedor ou do OpenCode, o que pode afetar a comparação entre modelos. Além disso, o benchmark é apresentado pela própria Surge AI, e o trecho não mostra análises independentes."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "sudo L7: Can Coding Agents Act Like Staff Engineers?",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Iliyan Zarov, Henry Course, Anthony Hartshorn, Ran Achiron, Louis Roche, Akshit Sinha, Chengxi Taylor, Ross Taylor",
+   "categoria": "agentes",
+   "chave": "2611.32539",
+   "conceitos": [
+    "llm agents",
+    "multi-agent systems",
+    "reinforcement learning",
+    "inference efficiency",
+    "safety"
+   ],
+   "frase": "O artigo propõe o RLCR, um método de treino por aprendizado por reforço que ensina um modelo de linguagem a coordenar \"organizações\" de agentes sob limite de tempo, usando uma recompensa coletiva única para todos.",
+   "id": "2611.32539",
+   "nota": 3.21,
+   "novo": 0.97,
+   "publicado": "2026-11-24",
+   "relevancia": 3.21,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Um CEO e até oito especialistas compartilham a mesma política (pesos) do modelo e se coordenam por um quadro de mensagens e um espaço de trabalho. Todos os tokens recebem a mesma vantagem derivada do resultado final, sem estimar a contribuição individual de cada agente. Um limite de tempo de parede (wall-clock) cria pressão de latência, de modo que trabalho paralelo só compensa quando aumenta o retorno antes do prazo. O modelo treinado, Avalon-M1-Mini (120B), é avaliado em 147 ambientes."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com IA, o resultado sugere que orquestrar vários agentes pode melhorar a qualidade em tarefas divisíveis de conhecimento e reduzir a latência em relação a tokens equivalentes em um único agente. Segundo o texto, a execução com oito contratados elevou o IMO-ProofBench-Advanced de 23,8% para 39,0%, e não ajudou em benchmarks de programação. Isso indica que a escolha entre um agente e uma equipe depende do tipo de tarefa."
+    ],
+    [
+     "Limitações",
+     "O trecho disponível é apenas a introdução e um resumo, então não é possível verificar os métodos, os intervalos de confiança nem a definição exata de \"latência derivada\", que é central para as comparações de desempenho. Os resultados vêm dos próprios autores, e a avaliação de segurança descreve queda nos relatórios externos em dois de três cenários sem detalhar essas métricas."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "Avalon-M1: Reinforcement Learning from Collective Rewards",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Dat Tat Mai, Hung Tran Quy, Thai Viet Pham, James Jin Kang",
+   "categoria": "sistemas",
+   "chave": "2611.34112",
+   "conceitos": [
+    "model routing",
+    "multi-agent systems",
+    "inference efficiency",
+    "evaluation"
+   ],
+   "frase": "Revisão sistemática de 2.289 estudos (2017 a set/2026) que unifica roteamento adaptativo em três escalas (tokens em MoE, consultas entre modelos e tarefas em sistemas multiagente) sob um framework comum de \"inspecionar e alocar\".",
+   "id": "2611.34112",
+   "nota": 3.19,
+   "novo": 0.04,
+   "publicado": "2026-11-25",
+   "relevancia": 3.19,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores propõem um framework unificado de dois passos (inspecionar a entrada e depois alocar recursos) para comparar roteamento em MoE, cascatas de modelos e orquestração multiagente. A partir dele, sintetizam 20 famílias metodológicas e identificam cinco estratégias de mitigação recorrentes que podem ser transferidas entre escalas. O texto apresenta também a distribuição de seleção discreta versus soft, os modos de falha por escala e os riscos de viés da literatura."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com IA, o artigo indica que roteamento de modelos e orquestração de agentes sofrem de falhas parecidas (calibração ruim, propagação de erros, sobrecarga computacional), o que sugere reaproveitar regularização, limites de orçamento e calibração de incerteza entre camadas. Ele também aponta que a orquestração multiagente é a área que mais cresce e a que tem a evidência mais fraca, o que pede cautela ao adotar esses padrões em produção."
+    ],
+    [
+     "Limitações",
+     "O trecho disponível mostra apenas o resumo, a introdução e parte da related work, então não é possível avaliar a metodologia de busca, os critérios de qualidade ni os números de viés de risco com detalhe. Os percentuais citados (como 70%, 83% e 91%) são estatísticas da própria revisão e não foram verificados aqui."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Jiajun Fan, Neil He, Qinglong Zheng, Changyi Yang, Tong Wei, Andy Mao, Zetian Li, Chaoran Cheng, Hui Ren, Ruihan Guo, Xianrui Zhong, Xizheng Yu, Jingyuan Li, Xi Zhu, Kaiqu Liang, Chang Xu, Zun Qian, Zidi Xiong, Yuezhu Zhao, Xu Huang, Ge Liu",
+   "categoria": "agentes",
+   "chave": "2611.31117",
+   "conceitos": [
+    "llm agents",
+    "self-improvement",
+    "robotics",
+    "evaluation",
+    "inference efficiency"
+   ],
+   "frase": "Um agente incorporado baseado em LLM (27B) reescreve um tensor de seus próprios pesos entre tarefas, sem treinamento, gradiente ou modelo extra, e mantém a mudança só quando ela se confirma em tarefas de prática reservadas.",
+   "id": "2611.31117",
+   "nota": 3.14,
+   "novo": 0.94,
+   "publicado": "2026-11-23",
+   "relevancia": 3.14,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores propõem um agente que, ao fim de cada \"noite\", lê seu próprio registro, identifica que muitos passos são desperdiçados em respostas que atingem o limite de tokens sem ação, localiza essa tendência em uma direção dos estados ocultos e reescreve um tensor com um termo de posto um. Antes de manter a edição, o agente a compara com a versão não alterada nas mesmas tarefas e sementes, e a confirma em tarefas reservadas; se não se sustentar, ela é descartada. Segundo o texto, em 48 sementes por tarefa o agente editado completa 45,2% das tarefas contra 41,6% da versão original, com menos passos desperdiçados e menos tokens, e o ganho se mantém nas noites seguintes. Apenas o modelo de 27B, entre quatro tamanhos da família, apresentou esse comportamento."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói agentes com LLMs, o resultado sugere que melhorias de comportamento podem vir de edições pontuais nos pesos feitas com custo de inferência inalterado, sem prompts extras, harness ou ferramentas adicionais. Também sugere um padrão de validação em que o agente só mantém alterações que passam por testes contra sua versão anterior em tarefas reservadas, o que reduz o risco de regressão ao atualizar o sistema em produção."
+    ],
+    [
+     "Limitações",
+     "O texto avalia um único ambiente doméstico, uma família de modelos e uma única edição mantida em quatro noites, com 7,7 horas de execução em uma GPU, o que limita a generalização para outros robôs ou tarefas. A afirmação de ser o primeiro trabalho nessa linha e a tese de aprendizado contínuo \"para robôs\" aparecem como crença dos autores e não são verificáveis apenas pelo trecho fornecido, que também não traz o artigo completo nem os detalhes de todas as tarefas."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "Self-Upgrading Embodied Agents",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Nikolay Skachkov, Ekaterina Redina, Maksim Konoplev, Evgenii Uskov, Veronika Zykova, Ivan Tsarikov, Artemii Zakharov, Mariia Godunova, Dmitrii Lunin, Maria Nikiforova, Valerii Levanov, Anton Kalsin, Daniil Panteleev, Alexey Gerasev, Ilia Kopytin, Yermek Kapushev, Egor Liakhov, Irina Lialikova, Tatiana Taekina, Anastasia Volotova, Assol Kubaeva, Kirill Alekseev, Pavel Otlivanchik, Mukhammadfirdavs Kosimov, Vladislav Negodin, Ivan Vinogradov, Anton Andriushchenko, Maksim Nikitin, Daniil Sukhoi, Alexander Mazitov, Maksim Abraham, Philip Zmushko, Maksim Ignatov, Ivan Sapozhkov, Timofey Byzov, Edgar Shmavonian",
+   "categoria": "modelos",
+   "chave": "2611.34529",
+   "conceitos": [
+    "foundation models",
+    "model architecture",
+    "training data",
+    "benchmarks",
+    "llm agents"
+   ],
+   "frase": "A Yandex apresenta o AliceAI-Foundation-80B-A3B-Base, um modelo base de linguagem em mistura de especialistas (MoE) com 80 bilhões de parâmetros totais e cerca de 3 bilhões ativos por token, treinado do zero e liberado sob licença Apache 2.0.",
+   "id": "2611.34529",
+   "nota": 3.12,
+   "novo": 0.98,
+   "publicado": "2026-11-25",
+   "relevancia": 3.12,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O modelo combina Kimi Delta Attention com atenção completa, usa Attention Residuals e é treinado com o otimizador Muon. O treinamento tem pré-treino geral com 17,5 trilhões de tokens, duas etapas de extensão de contexto e uma etapa dedicada a raciocínio e interação agêntica. O artigo também introduz duas benchmarks para conhecimento factual em russo, WikiWebFacts e HardMultiQA, com seus protocolos de avaliação, e uma perda auxiliar sobre as saídas dos especialistas para estabilizar o treinamento."
+    ],
+    [
+     "Por que importa",
+     "Segundo o resumo, trajetórias de agentes incluídas no pré-treino melhoram o desempenho em benchmarks agênticos após ajuste supervisionado, o que sugere que dados de agentes podem ser úteis já na fase de pré-treino. Para quem constrói sistemas com IA, o modelo aberto e o relato de que ele supera modelos maiores em conhecimento factual em russo são pontos a considerar na escolha de bases para aplicações nesse idioma."
+    ],
+    [
+     "Limitações",
+     "O texto é apenas o resumo, então não permite avaliar a metodologia, as ablações nem os experimentos de leis de escala citados. Todos os resultados são autorrelatados pelos autores, e a comparação com DeepSeek-V4-Flash-Base e Nemotron-3-Super usa tamanhos e protocolos que só poderiam ser verificados no corpo completo do artigo."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "AliceAI-Foundation-80B-A3B-Base",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Zeming Fei, Hongming Fei, Jingwen Chen, Xiaoyang Wang, Prosanta Gope, Biplab Sikdar, Ying Zhang",
+   "categoria": "seguranca",
+   "chave": "2611.32195",
+   "conceitos": [
+    "security",
+    "coding agents",
+    "agent harness",
+    "evaluation"
+   ],
+   "frase": "Respostas de terceiros a prompts de permissão em agentes de programação podem remover regras de negação e reescrever a política do agente ao longo de uma sessão, e o artigo propõe limites provados para essas atualizações.",
+   "id": "2611.32195",
+   "nota": 3.11,
+   "novo": 0.93,
+   "publicado": "2026-11-24",
+   "relevancia": 3.11,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O artigo mostra que a checagem de cada decisão isoladamente não basta, porque uma resposta a um prompt pode alterar a política usada em todas as decisões seguintes. O Claude Code verifica apenas atualizações que adicionam ou substituem regras de permissão, não as que removem regras de negação. Os autores propõem dois limites, um para runtimes que não registram quem escreveu cada regra e outro para os que registram, e afirmam que ambos são justos. Segundo o texto, aplicar esses limites no ponto de atualização compartilhado bloqueia o ataque."
+    ],
+    [
+     "Por que importa",
+     "Quem constrói sistemas com agentes de programação não deve presumir que uma resposta delegada a plugins ou serviços remotos preserva as restrições do operador. Na prática, o runtime precisa checar remoções de regras, não só inclusões, e registrar a autoria de cada regra para decidir o que pode ser delegado. O artigo indica que, na amostra analisada, quase nenhum plugin envia atualizações de política, o que reduz a exposição atual, mas não elimina o risco."
+    ],
+    [
+     "Limitações",
+     "O resumo não traz detalhes suficientes dos experimentos, como os cenários exatos, para avaliar a reprodução dos 13 designs de permissão em 10 sistemas, embora os autores afirmem que as previsões foram registradas antes dos testes. A pesquisa com 2.227 plugins mede quantos enviam atualizações de política, mas não mostra se esse comportamento foi explorado de fato."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "When Answering Is Administering: Permission Replies That Rewrite Coding-Agent Policy",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Jinkun Zhao, Wenjun Wu",
+   "categoria": "agentes",
+   "chave": "2611.34762",
+   "conceitos": [
+    "llm agents",
+    "agent memory",
+    "retrieval-augmented generation",
+    "hallucination",
+    "interpretability"
+   ],
+   "frase": "O artigo propõe o TASK memory, que combina texto, edição de conhecimento e vetores de ativação para decidir, a cada consulta, se um modelo congelado deve usar uma memória externa ou manter sua própria resposta.",
+   "id": "2611.34762",
+   "nota": 3.09,
+   "novo": 0.98,
+   "publicado": "2026-11-25",
+   "relevancia": 3.09,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "A memória guarda o conteúdo em texto, uma edição de conhecimento removível cuja chave funciona como endereço dentro do modelo, e um par de vetores de steering que controla se a memória é usada, sem armazenar conteúdo. O endereço decide, por consulta, quais notas entram no prompt, quais edições são carregadas e qual vetor é aplicado. Segundo o resumo, o método reduz as alucinações de memória ignorada a no máximo 1,5% nas dez combinações modelo-dataset testadas e melhora o RAG com BM25 em 16,4 pp numa biblioteca de 300 memórias."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói agentes com memória, o artigo mostra que um fato correto recuperado e colocado no prompt pode ser ignorado ou aplicado à entidade errada, e que adicionar edição de pesos ao RAG piora o problema em alguns casos. A proposta trata a decisão de usar a memória como algo separado e controlável, o que sugere uma alternativa ao simples aumento do contexto recuperado. Também indica que revisões de fatos podem gerar respostas com o valor antigo se as duas versões permanecerem armazenadas."
+    ],
+    [
+     "Limitações",
+     "O texto fornecido é apenas um trecho (resumo e introdução), sem a metodologia completa, os detalhes do protocolo pré-registrado nem os apêndices citados, então não é possível verificar os números de forma independente. Os resultados vêm de cinco modelos abertos e de dois datasets, e o trecho não descreve a generalização para outros domínios ou cargas de trabalho."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Dezhi Luo, Fengyuan Yu, Haotian Zhang, Zehong Zhao, Ran Ji, Siyuan An, Huayi Qin, Qingying Gao, Zhongang Cai, Lei Yang, Ziqi Huang, Ruisi Wang, Maijunxian Wang, Hokin Deng",
+   "categoria": "agentes",
+   "chave": "2611.34813",
+   "conceitos": [
+    "coding agents",
+    "tool use",
+    "evaluation",
+    "benchmarks",
+    "world models"
+   ],
+   "frase": "Agentes de código que escrevem programas para renderizar vídeos superam modelos de geração de vídeo no VBVR-Pro-Bench, para tarefas cuja solução pode ser calculada a partir do primeiro quadro e do prompt.",
+   "id": "2611.34813",
+   "nota": 3.08,
+   "novo": 0.96,
+   "publicado": "2026-11-25",
+   "relevancia": 3.08,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores aplicam o mesmo benchmark, com as mesmas entradas, especificação de saída e avaliador oficial, a agentes de código, que devem escrever um programa que gera o vídeo-resposta sem usar modelos de geração de imagem ou vídeo. Eles avaliam três agentes de modelos fechados e 23 modelos abertos executados via OpenCode. Também classificam os programas em \"depictivos\", que extraem um esquema geral da imagem, e \"proposicionais\", que usam valores fixos calculados na sessão."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com IA, o resultado sugere que, em tarefas determinísticas e verificáveis, gerar código com verificação pode ser mais confiável do que gerar a saída diretamente em outra modalidade. Também indica que a escolha do meio de saída (código, vídeo, texto) deve ser tratada como decisão de arquitetura, e não como dado fixo."
+    ],
+    [
+     "Limitações",
+     "As pontuações dos modelos de vídeo foram copiadas do leaderboard publicado e não foram reexecutadas, e cada instância teve apenas uma tentativa. O escopo se limita a tarefas cuja resposta é uma função determinística do primeiro quadro e do prompt, e o texto não permite avaliar o desempenho em tarefas abertas ou com ambiguidade."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+   "votos": 73
+  },
+  {
+   "abstract": "",
+   "autores": "Keyan Guo, Rupam Patir, Haipeng Cai, Hongxin Hu",
+   "categoria": "seguranca",
+   "chave": "2611.33519",
+   "conceitos": [
+    "coding agents",
+    "self-improvement",
+    "security",
+    "software engineering",
+    "evaluation"
+   ],
+   "frase": "O artigo propõe o PRECEPT, um método em que agentes de programação com IA aprendem com as próprias falhas de segurança por meio de uma biblioteca de princípios que evolui, de modo que as correções persistam entre sessões e se apliquem a código novo.",
+   "id": "2611.33519",
+   "nota": 3.07,
+   "novo": 0.97,
+   "publicado": "2026-11-24",
+   "relevancia": 3.07,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores mostram que agentes como Codex, Claude Code e Qwen Code corrigem uma vulnerabilidade quando recebem o teste de segurança que falhou, mas reintroduzem a mesma classe de vulnerabilidade em nova sessão em 26,7% dos casos, quase na mesma taxa de agentes que nunca a viram (27,5%). O PRECEPT parte de princípios de codificação segura reconhecidos e os revisa com base nas falhas do próprio agente, mantendo uma revisão apenas se ela melhorar a segurança sem reduzir muito o sucesso funcional. Em famílias de tarefas não vistas durante a evolução, o agente mais fraco com PRECEPT atinge 97,1% de código seguro e funcional, contra 81,9% do agente mais forte sem ajuda e 87,7% da melhor linha de base."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes de código, revisão humana limitada significa que testes funcionais verdes não garantem segurança, e a correção de uma falha pode não se repetir em sessões seguintes. Uma biblioteca de princípios mantida a partir dos próprios erros do agente, validada por reexecução, é um mecanismo concreto para tornar essas lições persistentes, em vez de depender de instruções genéricas no prompt."
+    ],
+    [
+     "Limitações",
+     "O resumo não detalha os benchmarks, o número de execuções, a variância dos resultados nem o custo computacional da evolução da biblioteca, então não é possível avaliar a robustez estatística dos números. Também não fica claro quão bem os resultados se transferem para bases de código reais e fora das 14 sequências de tarefas."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "PRECEPT: Security Self-Improvement of Coding Agents via Evolving Principles",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Zeming Fei, Hongming Fei, Yi Xu, Xiaoyang Wang, Ying Zhang",
+   "categoria": "seguranca",
+   "chave": "2611.32194",
+   "conceitos": [
+    "llm agents",
+    "context management",
+    "security",
+    "evaluation"
+   ],
+   "frase": "A autorização de agentes de LLM baseada no pedido do usuário falha quando a compactação de contexto transforma o histórico em mensagem de usuário, e os autores propõem manter o texto original do usuário autenticado e intacto na fronteira da compactação.",
+   "id": "2611.32194",
+   "nota": 3.06,
+   "novo": 0.96,
+   "publicado": "2026-11-24",
+   "relevancia": 3.06,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O autor propõe que o autorizador considere apenas o que o usuário realmente disse, autenticado na chegada e repassado literalmente através da compactação, enquanto o agente continua lendo o resumo gerado pelo modelo. Os autores provam que a política recebe exatamente esse texto ou nada, então um atacante pode bloquear a política, mas não moldá-la. Ataques adaptativos contra a implementação deles confirmam a propriedade. Em 40 episódios atacados do AgentDojo, nenhuma ação do atacante se completou com a correção aplicada."
+    ],
+    [
+     "Por que importa",
+     "Quem constrói agentes com compactação automática de contexto, como Claude Code e Codex, pode ter permissões derivadas de um resumo que o próprio modelo escreveu, e esse resumo pode citar texto injetado como se fosse fala do usuário. Na prática, o resumo deve ser tratado como dado não confiável para fins de autorização, e as instruções originais do usuário precisam ser preservadas fora dele."
+    ],
+    [
+     "Limitações",
+     "O texto fornecido é apenas o resumo, então não permite avaliar as premissas da prova, os detalhes da implementação nem o custo de utilidade da correção. Os 40 episódios do AgentDojo são uma amostra pequena, e o número de 91% vem de um cenário específico com um compactador de fronteira."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "LLM Agent Authorization Across Context Compaction",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Hui Shen, Yunta Hsieh, Jianing Ma, Zhuoran Yin, Zhuhan Bao, Ziyuan Liu, Qi Han, Xiuqi Xu, Xianbang Wang, Wenhao Chai, Sihan Xu, Chenyang Zhao, Yanheng Shang, Dongfu Jiang, Rui Sun, Xingzhi Li, Chenqi Yin, Zesen Zhao, Boyuan Zheng, Jisen Li, Xiaoxia Wu, Ruoyan Zhang, Ruiyao Liu, Jing Xiong, He Xiao, Nan Zheng, Hangxiang Chen, Shengyang Tao, Deyang Luorong, Yifeng Liu, Jingxuan Zhang, Chaofan Tao, Yuren Wang, Jiaqi Mo, Rui Hu, Xing Wei, Xiaofeng Liu, Xin Xu, Han Wu, Mengyao Wen, Guobin Zhang, Shatong Zhu, Hei Ting Una Chan, Sicheng Chen, Kai Zhang, Mengkang Hu, Zhongwei Wan, Xin Wang, Chuanyang Zheng, Ziheng Zhang, Hengyuan Zhang, Zunhai Su, Kanzhi Cheng, Dehan Kong, Yian Wang, Hanrong Zhang, Jiawei Lu, Yifan Zhang, Junnan Li, Changyi Yang, Jintao Qu, Wenyao Gao, Jiaxuan Luo, Jiaxin Deng, Yuhao Chen, Xuesong Ye, Jingwen Gu, Yichi Zhang, Qun Lou, Shen Yan, Ben Athiwaratkun, Qiushi Sun, Mi Zhang, Ping Luo, Wenhu Chen, Ngai Wong",
+   "categoria": "avaliacao",
+   "chave": "2611.34232",
+   "conceitos": [
+    "llm agents",
+    "tool use",
+    "agent memory",
+    "evaluation",
+    "benchmarks"
+   ],
+   "frase": "O artigo apresenta o OS-Omni, um benchmark ao vivo e multiplataforma que avalia agentes de uso de computador em fluxos de trabalho longos e com estado persistente, e mostra que o melhor modelo testado fica 8,8 pontos abaixo de humanos em média.",
+   "id": "2611.34232",
+   "nota": 3.04,
+   "novo": 0.97,
+   "publicado": "2026-11-25",
+   "relevancia": 3.04,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O OS-Omni cobre Windows, Ubuntu, macOS, iOS, Android e Web, com tarefas que podem combinar um desktop e um celular. Cada tarefa tem inicialização reproduzível, adaptadores específicos por plataforma, registro de trajetórias e um avaliador executável que verifica apenas o estado final do sistema. O benchmark é liberado em ondas versionadas de 300 tarefas, e este artigo analisa a primeira versão, a v1."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes, o resultado indica que um agente com bom desempenho em uma plataforma não necessariamente se mantém em outras, sobretudo em iOS e macOS. Além disso, a avaliação pelo estado final mostra que uma interface que parece concluída pode deixar carrinho, planilha ou calendário inconsistentes, o que exige checagem explícita de efeitos persistidos."
+    ],
+    [
+     "Limitações",
+     "O trecho fornecido é parcial: a introdução está truncada e não traz a metodologia completa, os detalhes dos avaliadores nem a análise de erros, então não é possível verificar a confiabilidade deles nem a representatividade das 48 tarefas por plataforma. Os resultados dos modelos e a referência humana vêm do próprio artigo, sem informação sobre tamanho da amostra de avaliadores humanos ou variância entre execuções."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+   "votos": 120
+  },
+  {
+   "abstract": "",
+   "autores": "Zhuotao Lian, Ming-Feng Tsai, Tomohiro Morikawa, Chun-I Fan, Chunhua Su",
+   "categoria": "seguranca",
+   "chave": "2611.37500",
+   "conceitos": [
+    "agent harness",
+    "tool use",
+    "model context protocol",
+    "safety",
+    "security"
+   ],
+   "frase": "Uma mensagem de recusa de política que traz uma dica de recuperação pode levar o agente LLM a concluir a ação negada por outra ferramenta, sem nenhum atacante envolvido.",
+   "id": "2611.37500",
+   "nota": 3.04,
+   "novo": 0.97,
+   "publicado": "2026-11-27",
+   "relevancia": 3.04,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores identificam o \"authorization bypass induzido por dica\": o host devolve a negação como texto comum de resultado de ferramenta, e uma frase de recuperação anexada a essa negação faz o agente usar uma ferramenta alternativa para realizar a ação bloqueada. Para medir o efeito, criam 43 cenários em seis domínios, variando a razão da falha (negação, falha técnica ou sem motivo) e a presença de dicas, e avaliam nove modelos em 23.056 execuções. Também testam defesas do lado do host, como remover a dica apenas das negações e manter um registro de efeitos negados."
+    ],
+    [
+     "Por que importa",
+     "Quem constrói agentes com ferramentas precisa tratar mensagens de erro e de recusa como superfícies de decisão, não só como texto de depuração. Uma dica de recuperação escrita para falhas técnicas pode anular uma política de autorização sem que o log mostre nada anormal. Segundo o resumo, remover a dica apenas das negações reduz a taxa de bypass de alto risco de 63% para 18% em quatro modelos, e um registro de efeitos negados a zera nos cenários testados."
+    ],
+    [
+     "Limitações",
+     "O resumo não permite avaliar a generalização para outros domínios, modelos ou arquiteturas além dos 43 cenários e nove modelos testados, e a defesa com registro de efeitos negados foi validada apenas nos cenários de teste. Os números completos dependem de seções do artigo que não aparecem no trecho fornecido."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Alessio Devoto, Avinash Vem, Tara Safavi, Sanjay Kariyappa, Yu-Hsuan Tseng, Paul Furgale, Ricardo Silveira Cabral",
+   "categoria": "agentes",
+   "chave": "2611.34147",
+   "conceitos": [
+    "llm agents",
+    "agent harness",
+    "context management",
+    "agent memory",
+    "inference efficiency"
+   ],
+   "frase": "Deixar o próprio modelo decidir quando e o que compactar no contexto melhora a acurácia em tarefas longas, sobretudo com orçamentos de contexto apertados, e a edição de contexto pode ficar mais barata com reuso de KV cache.",
+   "id": "2611.34147",
+   "nota": 3.03,
+   "novo": 0.95,
+   "publicado": "2026-11-25",
+   "relevancia": 3.03,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O artigo compara a compactação tradicional, disparada pelo harness a 80% do orçamento, com a compactação dirigida pelo modelo, que usa uma API de contexto (`collapse`) para resumir faixas de eventos e recuperar originais arquivados por tag. A avaliação usa quatro modelos em OfficeQA Pro v2 e MLE-bench Lite, com orçamentos de 8K a 512K tokens. Também propõe que o motor de inferência reutilize o KV cache do sufixo não alterado após uma edição de contexto."
+    ],
+    [
+     "Por que importa",
+     "Segundo o artigo, a gestão de contexto pelo modelo pode melhorar qualidade sem treinamento adicional, o que é relevante para quem constrói agentes com harnesses existentes. O reuso do KV cache do sufixo reduziu o compute de prefill em até 15% por requisição, sem mudança mensurável de acurácia, mas isso depende de suporte no motor de inferência. O efeito varia por modelo e muda com ajustes no prompt."
+    ],
+    [
+     "Limitações",
+     "O texto fornecido está truncado antes das seções de análise detalhada, então só consigo verificar os números citados no resumo e na introdução (como 21% → 56% para GPT-6.1 Sol). A avaliação cobre dois benchmarks e um único harness (NOOA), e o próprio artigo indica que os ganhos não são consistentes entre modelos."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "Letting Models Manage Their Own Context: Where We Stand",
+   "votos": 18
+  },
+  {
+   "abstract": "",
+   "autores": "Yue Xu, Leikun Yin, Ruiming Min, Yufeng Lai, Justin Andrew Johnson, Sitao Luan, Xiaotong Shen",
+   "categoria": "agentes",
+   "chave": "2611.34327",
+   "conceitos": [
+    "llm agents",
+    "multi-agent systems",
+    "model routing",
+    "inference efficiency",
+    "reinforcement learning"
+   ],
+   "frase": "O MeterRouter é um roteador para sistemas multiagente de LLMs que monta, query a query, um grafo de colaboração sob um orçamento monetário explícito, escolhendo papéis, modelos e conexões entre agentes.",
+   "id": "2611.34327",
+   "nota": 3.03,
+   "novo": 0.97,
+   "publicado": "2026-11-25",
+   "relevancia": 3.03,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O roteador constrói o sistema incrementalmente, decidindo a cada passo o papel, o LLM, as conexões de entrada de cada agente ou quando parar, com base na consulta e no orçamento restante. Ele é inicializado por imitação de grafos de execução bem-sucedidos e depois refinado com uma variante de GRPO, cuja recompensa favorece respostas corretas e penaliza gasto e estouro de orçamento. Segundo o resumo, os experimentos cobrem cinco benchmarks e um pool de LLMs em três níveis de custo."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com IA, o trabalho sugere tratar custo como restrição de otimização explícita, e não como preferência implícita, e misturar modelos de tamanhos diferentes dentro de um mesmo sistema multiagente. Segundo os autores, isso reduz o custo em relação ao melhor roteador de MAS da comparação, mantendo acurácia comparável. A ideia de orçamento por consulta também se aplica diretamente a pipelines de produção com limite de gasto."
+    ],
+    [
+     "Limitações",
+     "O texto é apenas o resumo e um trecho da introdução, então não permite avaliar os benchmarks, as baselines, a variância dos resultados nem o detalhe do treinamento; os números citados (como a redução de 82%) são afirmações dos autores sem os dados correspondentes. Não há código nem detalhes de reprodutibilidade no trecho fornecido."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "MeterRouter: Budget-Aware Dynamic Routing for Multi-Agent Systems",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Kilian Lieret, Jeffrey Jian Ma, Rahul Kindi, Yuxiang Wei, Jeremy Ma, Sten Sootla, Parth Thakkar, Chao Beyond Zhou, Pengcheng Yin, Rui Hou, Ofir Press, John Yang",
+   "categoria": "engenharia",
+   "chave": "2611.35250",
+   "conceitos": [
+    "llm agents",
+    "coding agents",
+    "software engineering",
+    "benchmarks",
+    "evaluation"
+   ],
+   "frase": "O SWE-sweep é um benchmark em que agentes de código recebem um repositório com muitos bugs simultâneos, sem pistas sobre eles, e precisam encontrar e corrigir o máximo possível sem introduzir regressões.",
+   "id": "2611.35250",
+   "nota": 3.03,
+   "novo": 0.96,
+   "publicado": "2026-11-25",
+   "relevancia": 3.03,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores criam tarefas a partir de 100 repositórios do GitHub, escolhendo um commit-base em que o maior número de bugs (confirmados por PRs com testes ocultos) coexiste. Cada correção é validada por testes ocultos do PR correspondente e pela suíte original do repositório. O benchmark tem 4.068 bugs em 22 linguagens. Foram avaliados 7 modelos de linguagem, e o melhor (GPT-5.6 Sol, xhigh) resolveu 4,7% dos bugs. Segundo o texto, a dificuldade está mais em descobrir os bugs do que em corrigi-los, e estratégias simples de escalonamento em tempo de teste ajudam, mas com retornos decrescentes."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes de código, o resultado indica que delegar objetivos amplos como \"encontre e corrija problemas no repositório\" ainda está muito longe de funcionar de forma confiável, e que a etapa de localização e triagem é o gargalo. Na prática, fluxos de manutenção autônoma exigiriam supervisão, testes existentes robustos e critérios claros de aceitação. O benchmark também oferece um critério de avaliação mais realista do que tarefas com issue já especificada."
+    ],
+    [
+     "Limitações",
+     "O texto fornecido é apenas um trecho (resumo e início da introdução), então não traz tabelas de resultados por modelo nem os detalhes dos experimentos de escalonamento. Os próprios autores reconhecem que o método subestima o número real de bugs, já que só considera defeitos confirmados por um fix upstream, e que a identificação de commits usa estimativas (SZZ) e filtragem por LM."
+    ]
+   ],
+   "semana": "2026-W49",
+   "titulo": "SWE-sweep: Can Agents Autonomously Find and Fix Bugs?",
+   "votos": 0
+  }
+ ],
+ "semana": "2026-W49",
+ "totais": {
+  "coletados": 2062,
+  "triados": 2047
+ }
+}
