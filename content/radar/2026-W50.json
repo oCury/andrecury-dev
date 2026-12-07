@@ -1,0 +1,557 @@
+{
+ "artigos": [
+  {
+   "abstract": "",
+   "autores": "Weihao Tan, Zhiyuan Hu, Bairen Yi, Longtao Zheng, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou",
+   "categoria": "agentes",
+   "chave": "2612.02332",
+   "conceitos": [
+    "agent harness",
+    "long context",
+    "llm agents",
+    "multimodal",
+    "model compression"
+   ],
+   "frase": "O Lumine 2 é um agente generalista aberto que joga jogos AAA completos em tempo real, a partir de pixels brutos e ações de teclado e mouse, com memória de dois horizontes temporais.",
+   "id": "2612.02332",
+   "nota": 3.5,
+   "novo": 0.97,
+   "publicado": "2026-12-01",
+   "relevancia": 3.5,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Propõe um agente que opera com entrada de pixels e saída de teclado e mouse, combinando um histórico recente de 24 segundos com um histórico episódico de vários minutos. Introduz a inferência SASH (Sliding-And-Sawtooth Hybrid), que limpa periodicamente o histórico recente em padrão dente de serra e mantém o histórico episódico em janela deslizante, permitindo sessões longas em uma única GPU de consumo (RTX 5090). O modelo é baseado em Qwen3.5-9B e treinado com mais de 10.000 horas de gameplay em 134 jogos."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com IA, o texto indica que o controle de baixo nível deixou de ser o principal gargalo, e que os próximos desafios são memória multimodal e aprendizado em contexto. O artigo também libera pesos, dados, receita de treino e engine de inferência, o que permite reproduzir e adaptar a arquitetura de memória em agentes de longo prazo."
+    ],
+    [
+     "Limitações",
+     "O texto não permite avaliar a robustez dos resultados. Os números de conclusão de jogos vêm de execuções autônomas, mas não há no trecho fornecido detalhes sobre variância entre execuções, critérios de conclusão ou comparação com outros agentes. A introdução também é apenas um trecho, sem a seção de análise de falhas citada."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games",
+   "votos": 5
+  },
+  {
+   "abstract": "",
+   "autores": "Zezi Zeng, Yuke Zhao, Muzhao Tian, Yifan Yang, Qi Dai, Bei Liu, Kai Qiu, Bohan Zhuang, Jihua Zhu, Chong Luo",
+   "categoria": "agentes",
+   "chave": "2612.02442",
+   "conceitos": [
+    "agent harness",
+    "context management",
+    "agent memory",
+    "tool use",
+    "benchmarks"
+   ],
+   "frase": "O artigo propõe o Freehand, um harness de agentes que dá ao modelo um shell, memória própria e um medidor de uso e deixa o modelo decidir o restante, e relata melhor desempenho, menor custo e maior velocidade que os harnesses oficiais com modelos de fronteira.",
+   "id": "2612.02442",
+   "nota": 3.36,
+   "novo": 0.95,
+   "publicado": "2026-12-01",
+   "relevancia": 3.36,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Harnesses convencionais tomam decisões pelo modelo antes de ele ver a tarefa: prompts que prescrevem a abordagem, conjuntos fixos de ferramentas, timeouts e compactação de contexto por limiar. O Freehand segue uma regra única: fornecer shell, memória e medidor, e deixar o resto a cargo do modelo. Segundo o resumo, ele supera os harnesses de primeira parte (Codex, Claude Code e Gemini CLI) em todas as 11 configurações avaliadas, com média de 5,1 pontos a mais e 49% de custo a menos."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói agentes, o resultado sugere que regras fixas de orquestração, como prompts prescritivos, limites de tempo e compactação automática, podem prejudicar modelos mais fortes, e que dar mais autonomia ao modelo pode reduzir custo e latência. Na prática, isso indica um teste a fazer: comparar o harness atual com uma versão que delegue mais decisões ao modelo. O artigo também sugere que, com modelos de nível inferior, os harnesses de primeira parte voltam a vencer, então a escolha depende do modelo usado."
+    ],
+    [
+     "Limitações",
+     "Só tenho o resumo, então não consigo verificar os cinco domínios, os benchmarks, a metodologia de medição de custo e tempo nem a robustez dos resultados. O texto não especifica quais modelos de fronteira foram usados, o que limita a generalização das afirmações."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "votos": 189
+  },
+  {
+   "abstract": "",
+   "autores": "Tobias Knopp",
+   "categoria": "engenharia",
+   "chave": "2612.00427",
+   "conceitos": [],
+   "frase": "Um agente de programação, guiado por um especialista, construiu em 60 horas uma biblioteca de FFT portátil que superou a biblioteca mais rápida concorrente em boa parte dos casos medidos.",
+   "id": "2612.00427",
+   "nota": 3.23,
+   "novo": 0.95,
+   "publicado": "2026-11-30",
+   "relevancia": 3.23,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O artigo descreve uma biblioteca de transformada rápida de Fourier (FFT) escrita pelo agente, distribuída como pacote Julia e como biblioteca C, com suporte a processadores ARM e x86 e a GPUs da Apple e da NVIDIA. Segundo o texto, o agente fechava lacunas de desempenho medidas em relação a concorrentes, enquanto o especialista conferia o trabalho e definia contra o que medir. Essas decisões de medição funcionaram como a especificação do projeto."
+    ],
+    [
+     "Por que importa",
+     "O resultado indica que agentes de programação podem produzir software científico sensível a desempenho e competitivo com bibliotecas de décadas de trabalho especializado, desde que haja métricas claras. Para quem constrói sistemas com IA, a implicação prática é que benchmarks e critérios de avaliação bem definidos funcionam como especificação para o agente, e que o trabalho humano de maior valor pode estar em escolher esses critérios."
+    ],
+    [
+     "Limitações",
+     "Só tenho o resumo do artigo, então não é possível verificar a metodologia, o hardware, os tamanhos de transformada testados nem a variância das medições. Os percentuais citados (76–85% nos processadores, 73% na GPU da Apple e paridade com VkFFT na GPU da NVIDIA) são afirmações dos autores que dependem desses detalhes.\n\n**CONCEITOS:** coding agents; software engineering; benchmarks; human-ai interaction; scientific discovery\n\n> Resumo feito só a partir do abstract: o artigo não tem versão HTML no arXiv."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "Faster than the West: agentic engineering of a portable fast Fourier transform",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Ben Krause",
+   "categoria": "sistemas",
+   "chave": "2611.41874",
+   "conceitos": [
+    "inference efficiency",
+    "model compression",
+    "long context",
+    "model architecture",
+    "fine-tuning"
+   ],
+   "frase": "O Millie 2 adapta um modelo de 177 bilhões de parâmetros para rodar em celular com 12 GB de RAM e contexto de até um milhão de tokens, transmitindo do armazenamento os pesos e o histórico de atenção que não cabem na memória.",
+   "id": "2611.41874",
+   "nota": 3.21,
+   "novo": 0.97,
+   "publicado": "2026-11-30",
+   "relevancia": 3.21,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O método de streaming de experts usa uma camada anterior para prever quais experts serão necessários e favorece os que já estão na RAM, iniciando as leituras faltantes enquanto as camadas anteriores ainda computam. A Residency-Biased Attention (RBA) mantém um índice compacto de todo o histórico e dá preferência aos blocos de chaves e valores já residentes na memória. Para recuperar qualidade, os pesos comprimidos ficam fixos, treinam-se apenas as escalas compartilhadas, e o treino respeita as mesmas restrições de roteamento usadas na inferência no celular."
+    ],
+    [
+     "Por que importa",
+     "O texto mostra que inferência local, privada e com contexto longo pode ser viável em celular mesmo quando pesos comprimidos e cache de atenção, somados, excedem a RAM disponível. Para quem constrói sistemas com IA, a lição é que escolhas de roteamento e de seleção de atenção que consideram o que já está em memória podem reduzir a espera por I/O sem depender apenas de trocar o modelo por outro menor."
+    ],
+    [
+     "Limitações",
+     "O texto afirma que o modelo fica \"próximo\" do pai em raciocínio, código, seguimento de instruções e agentes, mas no trecho disponível não há números de benchmark, então não é possível medir a perda real de qualidade. As velocidades reportadas (14,1 e 9,9 tokens/s) vêm de um único aparelho, e o teste de 2,5M posições repete um prefixo salvo, o que não equivale a avaliar qualidade em contexto real desse tamanho."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+   "votos": 3
+  },
+  {
+   "abstract": "",
+   "autores": "Yi-Chia Chen, Simon Frieder",
+   "categoria": "agentes",
+   "chave": "2612.07885",
+   "conceitos": [
+    "coding agents",
+    "agent memory",
+    "model compression",
+    "inference efficiency",
+    "reinforcement learning"
+   ],
+   "frase": "Os autores apresentam um sistema de agentes de programação para as competições ARC-AGI-2 e ARC-AGI-3, que roda um LLM open-source compactado, sem internet e com pouco hardware e tempo.",
+   "id": "2612.07885",
+   "nota": 3.17,
+   "novo": 0.97,
+   "publicado": "2026-12-04",
+   "relevancia": 3.17,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "No ARC-AGI-2, agentes independentes constroem e testam programas de transformação em workspaces separados, e um agente revisor refina as respostas candidatas. No ARC-AGI-3, o agente testa hipóteses sobre as regras do jogo com lotes curtos de ações e guarda regras confirmadas, hipóteses descartadas e scripts em arquivos que persistem entre janelas de contexto. Para caber no hardware, o modelo de 176B parâmetros passa por poda de experts, quantização de 3 bits e destilação com consciência de quantização, e o SGLang é adaptado para manter o histórico de atenção esparsa na memória do host e preservar o estado da sessão entre chamadas de ferramentas. Um recorder no servidor grava trajetórias com tokens exatos e probabilidades, para destilação e RL offline."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes, o trabalho mostra duas técnicas práticas: memória persistente em arquivos, independente da janela de contexto, e reaproveitamento de estado entre chamadas de ferramentas para reduzir prefill repetido. Gravar trajetórias do runtime em produção também permite treinar o modelo depois com esses dados. Os autores concluem que o ganho vem da combinação de muitas escolhas de design, inferência e treino, e não de um componente isolado."
+    ],
+    [
+     "Limitações",
+     "Os scores (87,22 no ARC-AGI-2 e 75,56 no ARC-AGI-3) são de leaderboards públicos, que cobrem só parte das tarefas ocultas, e os resultados privados não estavam disponíveis. As execuções repetidas variam até 5 pontos, e as configurações diferem também em harness, então o efeito do RL não é isolado. O trecho fornecido é só o resumo e a introdução, então não permite avaliar os detalhes de treino nem os experimentos de ablação."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "No Silver Bullets for Top-Ranked ARC-AGI-2 & 3 Agents",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Shayan Talaei, Gino Chiaranaipanich, Amirreza Zeinali, Amir Youssefi, Azalia Mirhoseini, Amin Saberi",
+   "categoria": "agentes",
+   "chave": "2612.00191",
+   "conceitos": [
+    "llm agents",
+    "planning",
+    "inference efficiency",
+    "context management",
+    "multi-agent systems"
+   ],
+   "frase": "O artigo propõe usar o tempo ocioso dos agentes, antes da tarefa chegar e enquanto esperam ferramentas, para gerar raciocínio preparatório, e mostra que isso melhora o trade-off entre desempenho e custo de inferência.",
+   "id": "2612.00191",
+   "nota": 3.13,
+   "novo": 0.97,
+   "publicado": "2026-11-30",
+   "relevancia": 3.13,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores definem \"proactive compute\" como os tokens que um agente gera antes de receber a tarefa (estudo offline, sobre o contexto disponível) e enquanto aguarda o resultado de uma ferramenta (online). Eles controlam esses orçamentos em nível de token com budget forcing e medem o efeito em nove benchmarks, quatro famílias de modelos e oito tarefas do MLE-Bench. Para contextos maiores que uma janela, propõem estudos estruturados (estilo wiki, seguindo a hierarquia de arquivos) e estudos multiagente."
+    ],
+    [
+     "Por que importa",
+     "Se o agente já tem acesso ao repositório ou ao sistema de arquivos antes da tarefa, parte do custo de raciocínio pode ser paga antes, reduzindo tokens e chamadas de ferramenta na resposta final. No SWE-QA-Pro, um estudo de 16k tokens reduziu à metade o raciocínio no teste e cortou as chamadas de ferramenta cerca de dez vezes, mantendo o desempenho. Para quem projeta agentes, isso sugere tratar o tempo de espera de ferramentas como orçamento de computação útil, não como latência perdida."
+    ],
+    [
+     "Limitações",
+     "O texto fornecido é um trecho com a introdução cortada, então não permite avaliar métodos, detalhes estatísticos nem todos os resultados. Os ganhos são relatados em benchmarks específicos e em um cenário sem treinamento, e o custo amortizado só é quantificado no Harvey LAB, onde as tarefas compartilham contexto."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "Scaling Proactive Compute: When Agents Anticipate the Task",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Romain Froger, Matteo Bettini, Théophile Laurent, Kavya Kopparapu, Grégoire Mialon, Amine Benhalloum, Djamé Seddah, Thomas Scialom",
+   "categoria": "agentes",
+   "chave": "2611.41417",
+   "conceitos": [
+    "llm agents",
+    "agent memory",
+    "context management",
+    "reinforcement learning",
+    "evaluation"
+   ],
+   "frase": "Agentes de IA se comportam de forma diferente quando resolvem tarefas em sequência numa sessão persistente, e o artigo propõe o Seq-RL, um método de treino que usa essa persistência para melhorar o agente.",
+   "id": "2611.41417",
+   "nota": 3.1,
+   "novo": 0.97,
+   "publicado": "2026-11-30",
+   "relevancia": 3.1,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O artigo adapta os benchmarks GAIA2 e SWE-Bench Pro para avaliação sequencial, em que o agente resolve até 20 ou 40 tarefas na mesma sessão, sem reset entre elas, mantendo tarefas e avaliadores inalterados. Propõe também o Seq-RL, que treina o agente em sessões persistentes com recompensa pelo resultado da própria tarefa e das tarefas seguintes. Treinado apenas com dados estilo GAIA2, o Seq-RL reduz a lacuna sequencial no SWE-Bench Pro para 6,0 pontos percentuais, contra 21,9 do RL de tarefa única."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói agentes que trabalham por longos períodos, o que fica na sessão (scripts, arquivos, memória) influencia as tarefas seguintes. O reuso reduz o consumo de tokens em até 60%, mas pode propagar premissas não verificadas, como um script de paginação com limite fixo que deixa registros de fora. Isso indica que avaliações feitas com tarefas isoladas podem não detectar esse tipo de falha."
+    ],
+    [
+     "Limitações",
+     "O texto é um trecho que traz a introdução e a seção de trabalhos relacionados, sem a metodologia completa de treino do Seq-RL, número de execuções, variância dos resultados ou detalhes da função de recompensa, então não é possível avaliar a robustez estatística dos ganhos. Os números do SWE-Bench Pro vêm de um teste zero-shot em um domínio, e o trecho não permite estimar quão bem o método generaliza para outros modelos e ambientes."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Zijian Chen, Gonçalo Faria, Jingming Zhuo, Rulin Shao, Shashank Gupta, Dongfu Jiang, Luke Zettlemoyer, Pang Wei Koh, Noah A. Smith, Faeze Brahman, Pradeep Dasigi, Akari Asai",
+   "categoria": "agentes",
+   "chave": "2612.02821",
+   "conceitos": [
+    "llm agents",
+    "reinforcement learning",
+    "retrieval-augmented generation",
+    "synthetic data",
+    "benchmarks"
+   ],
+   "frase": "O DR-Anything constrói automaticamente tarefas de pesquisa e ambientes de busca locais simulados, permitindo treinar agentes de Deep Research com RL sem depender de APIs de busca na web.",
+   "id": "2612.02821",
+   "nota": 3.1,
+   "novo": 0.97,
+   "publicado": "2026-12-01",
+   "relevancia": 3.1,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Um agente de Deep Research parte de uma coleção de documentos e de algumas dezenas a centenas de sementes (entidades ou consultas) para gerar perguntas de treino e seus verificadores. Em seguida, o framework expande um corpus de busca local com páginas da web que o agente provavelmente consultaria, usando a web apenas uma vez, durante a construção do ambiente. Com isso, os autores treinam o modelo DR-Tulu2-4B, a partir do Qwen3.5-4B, apenas com RL, em ambientes de busca geral, finanças e ciência."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes, o ponto prático é que buscas locais reduzem o tempo de espera por rollout (233 vezes, segundo o texto) e eliminam as taxas de API, o que permite escalar o throughput de treino com mais GPUs. O texto também indica que o treino em ambiente simulado manteve o desempenho do treino com busca ao vivo, o que sugere uma alternativa viável para treinar agentes em domínios específicos."
+    ],
+    [
+     "Limitações",
+     "O trecho fornecido contém apenas o resumo e parte da introdução e da seção de trabalhos relacionados, então não é possível avaliar os métodos, a qualidade dos verificadores nem os resultados completos dos benchmarks, que são reportados pelos próprios autores. A alegação de ausência de sim-to-real gap se baseia em comparações feitas pelos autores em três domínios."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
+   "votos": 32
+  },
+  {
+   "abstract": "",
+   "autores": "Kunlun Zhu, Hongyi Du, Junyu Lu, Zhenhailong Wang, Cheng Qian, Zhongzhu Zhou, Malavika Venu, Xiangru Tang, Xiaomin Li, Pan Lu, Shang Zhu, Jiaxuan You, James Zou, Heng Ji, Gene Robinson",
+   "categoria": "agentes",
+   "chave": "2612.06455",
+   "conceitos": [
+    "llm agents",
+    "multi-agent systems",
+    "agent harness",
+    "evaluation",
+    "benchmarks"
+   ],
+   "frase": "O NatureSwarm propõe uma organização adaptativa para sistemas multiagente com LLMs que usa mecanismos de coordenação inspirados em grupos animais sem líder, seguindo um coordenador central apenas enquanto ele responde a tempo.",
+   "id": "2612.06455",
+   "nota": 3.09,
+   "novo": 0.97,
+   "publicado": "2026-12-03",
+   "relevancia": 3.09,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores medem os limites da coordenação central em sistemas multiagente com LLMs, com equipes de até 1.024 agentes em três cenários: decisões coletivas de grupos animais, resgate com drones e resposta a epidemias. O NatureSwarm combina mecanismos de coordenação sem líder (como limiares de resposta, modelo de divisão de trabalho em insetos sociais) e adapta a organização por tarefa, usando um coordenador somente enquanto ele atende o time com rapidez. Ele é comparado com coordenadores centrais e com projetos que usam apenas um dos mecanismos."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes, o texto indica que um orquestrador único vira gargalo e ponto de falha à medida que o time cresce, sobretudo com modelos menores, e que a latência do coordenador pode fazer ele perder para a coordenação descentralizada quando o ambiente muda durante as chamadas. Sugere também que um modelo menor com coordenação descentralizada pode se aproximar de um coordenador de modelo de fronteira a menos de um terço do custo por episódio, nos cenários testados."
+    ],
+    [
+     "Limitações",
+     "O resumo não traz detalhes de metodologia, variância, número de execuções nem a definição exata de métricas como \"vítimas salvas\", então não é possível avaliar a robustez dos resultados apenas por este texto. Os ganhos são reportados em cenários simulados e específicos (resgate, epidemia, decisões coletivas), e a generalização para tarefas reais de software não está demonstrada aqui."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+   "votos": 11
+  },
+  {
+   "abstract": "",
+   "autores": "Yuxin Chen, Zhengzhou Cai, Yi Zhang, Ziang Ye, Yaorui Shi, Mayongyi Jin, Yaqi Huo, Fan Wu, An Wang, Hansi Yang, Xi Su, Yueqing Sun, Xierui Song, Xiang Wang, An Zhang, Tat-Seng Chua",
+   "categoria": "avaliacao",
+   "chave": "2612.01122",
+   "conceitos": [
+    "llm agents",
+    "agent harness",
+    "benchmarks",
+    "evaluation",
+    "long context"
+   ],
+   "frase": "O HandsOffBench é um benchmark que testa se agentes de IA conseguem concluir de ponta a ponta projetos cotidianos em um mundo simulado, sem intervenção humana, e os resultados indicam que nenhuma configuração completa um projeto inteiro.",
+   "id": "2612.01122",
+   "nota": 3.08,
+   "novo": 0.97,
+   "publicado": "2026-12-01",
+   "relevancia": 3.08,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Os autores propõem 32 projetos cotidianos, divididos em 388 subtarefas com dependências entre etapas, executados em um ambiente simulado com 70 aplicações web, 194 serviços com estado e execução de código. A avaliação combina verificadores de estado e verificadores baseados em rubricas, com média de 195 critérios por projeto. Testam-se modelos de fronteira com um scaffold mínimo (HandsOff-Harness) e com harnesses de agentes amplamente usados."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com IA, o resultado sugere que o desempenho em operações isoladas não se transfere para projetos longos: o melhor modelo completa só 31,5% das subtarefas com o scaffold mínimo e 38,5% com harness. O texto indica que o desempenho cai nas etapas finais e que as mesmas subtarefas pontuam mais quando executadas isoladamente, o que aponta para a importância do design do harness, do controle de estado e da consistência entre etapas."
+    ],
+    [
+     "Limitações",
+     "O resumo e o trecho disponível não trazem a lista completa de modelos, a metodologia detalhada de criação das rubricas nem a validação dos verificadores, então não é possível avaliar sua confiabilidade a partir deste texto. O ambiente é simulado, e os próprios autores reconhecem que o benchmark busca aproximar, mas não reproduz, condições reais."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "HandsOffBench: Can Agents Autonomously Complete Everyday Projects from Start to Finish?",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Xuanming Shang, Yuhang Han, Yan Shu, Dingning Liu, Li Ding, Tao Qiang, Zhiqi Shao, Zequn Yang, Yanfeng Wang",
+   "categoria": "agentes",
+   "chave": "2611.41408",
+   "conceitos": [
+    "agent memory",
+    "context management",
+    "multimodal",
+    "reinforcement learning",
+    "benchmarks"
+   ],
+   "frase": "O PMM guarda uma memória temporal de legendas e transcrições sem consolidá-la na escrita e treina um modelo Qwen3.5-9B para lê-la com código Python em REPL, superando os baselines em cinco benchmarks de vídeo longo.",
+   "id": "2611.41408",
+   "nota": 3.07,
+   "novo": 0.97,
+   "publicado": "2026-11-30",
+   "relevancia": 3.07,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O sistema armazena legendas e transcrições com timestamps por janelas, sem fusão, alinhadas ao vídeo bruto. Um modelo Root lê essa memória com código Python persistente ao longo de várias rodadas, filtrando registros, consultando um submodelo congelado em lote (`ask`) e inspecionando frames sob demanda (`see`). O Root é treinado com fine-tuning supervisionado baseado em evidências anotadas e com aprendizado por reforço (GRPO) usando apenas a correção da resposta como recompensa."
+    ],
+    [
+     "Por que importa",
+     "A decisão sobre o que é relevante passa a ser tomada no momento da pergunta, e não na escrita da memória, o que evita perder detalhes que perguntas futuras possam exigir. Para quem constrói agentes, a memória pode ficar como variável no ambiente de execução em vez de texto no prompt, e o custo por pergunta (158K tokens, segundo o texto) depende da navegação programática feita pelo modelo."
+    ],
+    [
+     "Limitações",
+     "Só a introdução foi fornecida, então não é possível verificar a metodologia completa, os experimentos de ablação nem a variância entre execuções. O texto também não informa latência nem custo computacional total, apenas a contagem de tokens de entrada por pergunta."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+   "votos": 13
+  },
+  {
+   "abstract": "",
+   "autores": "Zheng Jiang, Fang Niu, Yong Yan, Fangzhou Xiong, Xinjie Lin, Yuzhao Peng, Deyao Hong, Houde Qian, Huan-ang Gao, Lifeng Sun",
+   "categoria": "avaliacao",
+   "chave": "2611.41685",
+   "conceitos": [
+    "llm agents",
+    "benchmarks",
+    "evaluation",
+    "reproducibility",
+    "multimodal"
+   ],
+   "frase": "É apresentado o FrontierCowork, um benchmark de 120 tarefas profissionais reais em que o melhor de dez sistemas de IA atinge 58,2 de 100.",
+   "id": "2611.41685",
+   "nota": 3.07,
+   "novo": 0.95,
+   "publicado": "2026-11-30",
+   "relevancia": 3.07,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "O artigo caracteriza seis desafios de trabalho profissional com agentes (continuação de trabalho, execução de longo prazo, adaptação dinâmica, descoberta de requisitos, dependência entre recursos e ancoragem multimodal) e os organiza em eixos temporal e espacial. As tarefas cobrem office, comunicação, pesquisa, engenharia, operações de negócio e design de mídia, e exigem entregáveis utilizáveis, como uma planilha funcional ou um projeto de design editável. Os entregáveis são avaliados por verificadores programáticos ocultos, e um modelo independente revisa apenas as qualidades que não podem ser checadas automaticamente."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes, o resultado indica que tarefas que exigem continuar um trabalho existente, lidar com mudanças de requisito e manter consistência entre arquivos ainda são difíceis: o melhor sistema fica abaixo de 60 em quatro dos seis domínios. O texto também afirma que falhas na gestão do trabalho podem comprometer sistemas que, de outra forma, seriam capazes, o que sugere avaliar o fluxo completo e não só a resposta final."
+    ],
+    [
+     "Limitações",
+     "O trecho fornecido está truncado no meio da descrição do primeiro desafio, então não é possível avaliar em detalhe a construção das tarefas nem a confiabilidade dos verificadores e da revisão por modelo. Os nomes dos dez sistemas e os resultados por sistema e por domínio não aparecem no trecho, apenas o melhor escore geral."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "FrontierCowork: Benchmarking LLM Agents at the Frontier of Real-World Professional Work",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Lijie Yang, Tri Dao, Ravi Netravali, Rajarshi Saha, Muhammed Fatih Balın",
+   "categoria": "sistemas",
+   "chave": "2612.02036",
+   "conceitos": [
+    "inference efficiency",
+    "model compression",
+    "long context",
+    "llm agents",
+    "benchmarks"
+   ],
+   "frase": "O SealKV é um método de compressão do cache KV de LLMs que aplica quantização por trellis em blocos já completos, sem calibração, para reduzir memória e aumentar a vazão de decodificação.",
+   "id": "2612.02036",
+   "nota": 3.07,
+   "novo": 0.98,
+   "publicado": "2026-12-01",
+   "relevancia": 3.07,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Propõe quantizar o cache KV em blocos \"selados\", codificados somente depois que todos os seus tokens chegaram, o que permite usar trellis coding em um cache que cresce a cada token. Também subtrai um offset médio por canal compartilhado entre tokens vizinhos (block-mean subtraction), que a rotação não remove. Kernels de atenção com dequantização fundida leem os códigos diretamente e reconstroem os valores em registradores, sem gravar o cache descompactado na memória. Segundo o texto, a integração ao vLLM foi feita de ponta a ponta."
+    ],
+    [
+     "Por que importa",
+     "Para quem constrói sistemas com agentes e contextos longos, o cache KV limita tanto a velocidade de decodificação quanto o número de requisições simultâneas. Segundo o resumo, o método reduz a memória do cache em 6,6x no Qwen3-14B com perda de 0,37 ponto, e eleva a vazão de pico em 64K de contexto para 2,81x (4 bits) e 3,44x (2 bits) em relação ao BF16. A subtração do offset também melhora quantizadores existentes em até 32 pontos na recuperação de informação no GPT-OSS-120B."
+    ],
+    [
+     "Limitações",
+     "O trecho fornecido é parcial: a introdução está truncada e não há tabelas completas de benchmarks, configurações de hardware e intervalos de confiança, então não é possível avaliar a robustez dos números apresentados. Os ganhos de vazão são reportados para configurações específicas (como H100 e contexto de 64K), e os resultados vêm dos próprios autores."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "SealKV: Accurate Low-Bit KV Compression for Faster LLM Inference",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Yaoyao Ding, Qidong Su, Baorun Mu, Yang Hu, Zihao Ye, Caitlin Wang, Junru Shao, Shang Wang, Gennady Pekhimenko",
+   "categoria": "sistemas",
+   "chave": "2612.02898",
+   "conceitos": [
+    "coding agents",
+    "inference efficiency",
+    "software engineering",
+    "benchmarks"
+   ],
+   "frase": "O µSmith é uma fábrica de motores de serving de LLM em que agentes de programação constroem, a partir do zero, motores especializados para um modelo, hardware e carga específicos, e superam os melhores resultados publicados de vLLM, SGLang e TensorRT-LLM.",
+   "id": "2612.02898",
+   "nota": 3.07,
+   "novo": 0.96,
+   "publicado": "2026-12-01",
+   "relevancia": 3.07,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Cada passo de serving é um grafo explícito de kernels compilados a partir do código-fonte, o que permite aos agentes controlar a implementação de cada kernel, quais são fundidos e como se sobrepõem. Os agentes otimizam o motor de forma iterativa, mantendo uma mudança somente se ela passa nos testes de correção e torna o motor mais rápido. Um registro de todas as tentativas guia as explorações seguintes."
+    ],
+    [
+     "Por que importa",
+     "Para quem opera inferência com modelo e hardware fixos, o texto indica que a especialização pode render ganhos grandes de throughput por GPU em relação a motores genéricos, o que afeta custo por requisição. Segundo os autores, a mesma abordagem serviu o DeepSeek-V4.1-Flash em A100 com 1,72x o throughput por GPU dos melhores resultados publicados de vLLM em H100, e isso foi feito em 3 dias. Isso sugere que a barreira para criar motores sob medida pode cair com agentes de código."
+    ],
+    [
+     "Limitações",
+     "Os números são autorreportados pelos autores, da NVIDIA, e comparam com resultados publicados e não com reproduções independentes; o trecho disponível também não detalha o custo de engenharia, a orientação dada aos agentes nem a generalidade dos ganhos fora dos seis modelos testados. Por isso, não é possível avaliar a reprodutibilidade nem o custo total da abordagem."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "$μ$Smith: An Agentic Factory for the Fastest Specialized LLM Serving Engines",
+   "votos": 0
+  },
+  {
+   "abstract": "",
+   "autores": "Sixue Xing, Kerui Wu, Haoyu He, Yipin Guo, Yiyu Shi",
+   "categoria": "agentes",
+   "chave": "2612.00750",
+   "conceitos": [
+    "llm agents",
+    "multi-agent systems",
+    "evaluation",
+    "benchmarks",
+    "scientific discovery"
+   ],
+   "frase": "Group Evolution é um sistema multiagente em que agentes revisam por pares os resultados uns dos outros, com checagem formal e aceitação por unanimidade, para produzir resultados científicos em problemas sem pontuação automática.",
+   "id": "2612.00750",
+   "nota": 3.06,
+   "novo": 0.97,
+   "publicado": "2026-12-01",
+   "relevancia": 3.06,
+   "resumido": true,
+   "secoes": [
+    [
+     "O que propõe",
+     "Cada agente propõe resultados e também revisa os dos colegas. Um resultado precisa passar por uma checagem mecânica (kernel do Lean) e ser aprovado por três revisores que avaliam sem ver a autoria e comparam a declaração formal com a afirmação que ela sustenta. Uma objeção apoiada em evidência verificável veta o resultado. Os resultados aceitos entram em uma biblioteca compartilhada que todos os agentes usam como base, e o sistema roda com dez agentes em um modelo acessível por API pública."
+    ],
+    [
+     "Por que importa",
+     "O artigo mostra que revisão entre pares com regras explícitas, sem agente líder, pode selecionar resultados quando não existe métrica automática. Para quem constrói sistemas com IA, o padrão útil é combinar verificação formal, revisão com evidência verificável e veto por contraexemplo, para impedir que um erro aceito se propague para outros agentes que o reutilizam."
+    ],
+    [
+     "Limitações",
+     "Cada configuração foi executada uma única vez, e o texto não mostra com que frequência o sistema tem sucesso nem qual componente é indispensável, o que o próprio artigo admite. Os resultados principais vêm de um problema de matemática verificado em Lean e de um benchmark, então o texto não permite avaliar a generalização para domínios sem verificador formal. Além disso, o artigo reconhece que um kernel verifica a prova, mas não garante que o enunciado signifique o que se pretendia."
+    ]
+   ],
+   "semana": "2026-W50",
+   "titulo": "Agentic Group Evolution For Frontier Scientific Discovery",
+   "votos": 18
+  }
+ ],
+ "semana": "2026-W50",
+ "totais": {
+  "coletados": 2399,
+  "triados": 2399
+ }
+}
